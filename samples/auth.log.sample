@@ -1,0 +1,66 @@
+Dec  3 06:02:11 server sshd[1201]: Accepted password for deploy from 192.0.2.15 port 51001 ssh2
+Dec  3 06:15:40 server sshd[1210]: Failed password for deploy from 198.51.100.23 port 51022 ssh2
+Dec  3 06:15:58 server sshd[1210]: Failed password for deploy from 198.51.100.23 port 51023 ssh2
+Dec  3 06:16:20 server sshd[1211]: Accepted password for deploy from 198.51.100.23 port 51024 ssh2
+Dec  3 06:31:02 server CRON[881]: pam_unix(cron:session): session opened for user root
+Dec  3 06:45:19 server sshd[1220]: Accepted publickey for operator from 192.0.2.15 port 51100 ssh2: RSA SHA256:EXAMPLEFINGERPRINTNOTREAL
+Dec  3 06:58:44 server sshd[1231]: Failed password for operator from 192.0.2.44 port 51131 ssh2
+Dec  3 07:03:27 server sshd[1301]: Failed password for ubuntu from 203.0.113.10 port 42001 ssh2
+Dec  3 07:12:03 server sshd[1400]: Failed password for root from 203.0.113.66 port 53000 ssh2
+Dec  3 07:12:18 server sshd[1401]: Failed password for root from 203.0.113.66 port 53001 ssh2
+Dec  3 07:12:33 server sshd[1402]: Failed password for root from 203.0.113.66 port 53002 ssh2
+Dec  3 07:12:48 server sshd[1403]: Failed password for root from 203.0.113.66 port 53003 ssh2
+Dec  3 07:13:03 server sshd[1404]: Failed password for root from 203.0.113.66 port 53004 ssh2
+Dec  3 07:13:18 server sshd[1405]: Failed password for root from 203.0.113.66 port 53005 ssh2
+Dec  3 07:13:33 server sshd[1406]: Failed password for root from 203.0.113.66 port 53006 ssh2
+Dec  3 07:13:48 server sshd[1407]: Failed password for root from 203.0.113.66 port 53007 ssh2
+Dec  3 07:14:03 server sshd[1408]: Failed password for root from 203.0.113.66 port 53008 ssh2
+Dec  3 07:14:18 server sshd[1409]: Failed password for root from 203.0.113.66 port 53009 ssh2
+Dec  3 07:14:33 server sshd[1410]: Failed password for root from 203.0.113.66 port 53010 ssh2
+Dec  3 07:14:48 server sshd[1411]: Failed password for root from 203.0.113.66 port 53011 ssh2
+Dec  3 07:15:00 server sshd[1350]: pam_unix(sshd:session): session opened for user deploy
+Dec  3 07:15:03 server sshd[1412]: Failed password for root from 203.0.113.66 port 53012 ssh2
+Dec  3 07:15:18 server sshd[1413]: Failed password for root from 203.0.113.66 port 53013 ssh2
+Dec  3 07:15:33 server sshd[1414]: Failed password for root from 203.0.113.66 port 53014 ssh2
+Dec  3 07:15:48 server sshd[1415]: Failed password for root from 203.0.113.66 port 53015 ssh2
+Dec  3 07:16:03 server sshd[1416]: Failed password for root from 203.0.113.66 port 53016 ssh2
+Dec  3 07:16:18 server sshd[1417]: Failed password for root from 203.0.113.66 port 53017 ssh2
+Dec  3 07:16:33 server sshd[1418]: Failed password for root from 203.0.113.66 port 53018 ssh2
+Dec  3 07:16:48 server sshd[1419]: Failed password for root from 203.0.113.66 port 53019 ssh2
+Dec  3 07:17:03 server sshd[1420]: Failed password for root from 203.0.113.66 port 53020 ssh2
+Dec  3 07:17:18 server sshd[1421]: Failed password for root from 203.0.113.66 port 53021 ssh2
+Dec  3 07:17:33 server sshd[1422]: Failed password for root from 203.0.113.66 port 53022 ssh2
+Dec  3 07:17:48 server sshd[1423]: Failed password for root from 203.0.113.66 port 53023 ssh2
+Dec  3 07:18:03 server sshd[1424]: Failed password for root from 203.0.113.66 port 53024 ssh2
+Dec  3 07:18:18 server sshd[1425]: Failed password for root from 203.0.113.66 port 53025 ssh2
+Dec  3 07:19:02 server sshd[1426]: Connection closed by 203.0.113.66 port 53025
+Dec  3 08:04:10 server sshd[1500]: Invalid user admin from 198.51.100.140 port 61000
+Dec  3 08:04:12 server sshd[1500]: Failed password for invalid user admin from 198.51.100.140 port 61000 ssh2
+Dec  3 08:04:50 server sshd[1501]: Invalid user oracle from 198.51.100.140 port 61001
+Dec  3 08:04:52 server sshd[1501]: Failed password for invalid user oracle from 198.51.100.140 port 61001 ssh2
+Dec  3 08:05:30 server sshd[1502]: Invalid user test from 198.51.100.140 port 61002
+Dec  3 08:05:32 server sshd[1502]: Failed password for invalid user test from 198.51.100.140 port 61002 ssh2
+Dec  3 08:06:10 server sshd[1503]: Invalid user guest from 198.51.100.140 port 61003
+Dec  3 08:06:12 server sshd[1503]: Failed password for invalid user guest from 198.51.100.140 port 61003 ssh2
+Dec  3 08:06:50 server sshd[1504]: Invalid user pi from 198.51.100.140 port 61004
+Dec  3 08:06:52 server sshd[1504]: Failed password for invalid user pi from 198.51.100.140 port 61004 ssh2
+Dec  3 08:07:30 server sshd[1505]: Invalid user postgres from 198.51.100.140 port 61005
+Dec  3 08:07:32 server sshd[1505]: Failed password for invalid user postgres from 198.51.100.140 port 61005 ssh2
+Dec  3 08:08:10 server sshd[1506]: Invalid user mysql from 198.51.100.140 port 61006
+Dec  3 08:08:12 server sshd[1506]: Failed password for invalid user mysql from 198.51.100.140 port 61006 ssh2
+Dec  3 08:08:50 server sshd[1507]: Invalid user ftpuser from 198.51.100.140 port 61007
+Dec  3 08:08:52 server sshd[1507]: Failed password for invalid user ftpuser from 198.51.100.140 port 61007 ssh2
+Dec  3 08:09:30 server sshd[1508]: Invalid user user from 198.51.100.140 port 61008
+Dec  3 08:09:32 server sshd[1508]: Failed password for invalid user user from 198.51.100.140 port 61008 ssh2
+Dec  3 08:10:10 server sshd[1509]: Invalid user test1 from 198.51.100.140 port 61009
+Dec  3 08:10:12 server sshd[1509]: Failed password for invalid user test1 from 198.51.100.140 port 61009 ssh2
+Dec  3 08:10:50 server sshd[1510]: Invalid user admin2 from 198.51.100.140 port 61010
+Dec  3 08:10:52 server sshd[1510]: Failed password for invalid user admin2 from 198.51.100.140 port 61010 ssh2
+Dec  3 08:11:30 server sshd[1511]: Invalid user support from 198.51.100.140 port 61011
+Dec  3 08:11:32 server sshd[1511]: Failed password for invalid user support from 198.51.100.140 port 61011 ssh2
+Dec  3 08:20:31 server sshd[1310]: Failed password for ubuntu from 203.0.113.10 port 42055 ssh2
+Dec  3 08:47:55 server sshd[1318]: Failed password for ubuntu from 203.0.113.10 port 42102 ssh2
+Dec  3 09:05:14 server sshd[1601]: Accepted password for deploy from 192.0.2.15 port 51500 ssh2
+this line is not a syslog line at all and must be skipped
+Dec  3 09:20:41 server sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status sshd
+Dec  3 09:26:03 server sshd[1601]: Connection closed by authenticating user deploy 192.0.2.15 port 51500
